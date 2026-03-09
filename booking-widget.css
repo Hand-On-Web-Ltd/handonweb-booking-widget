@@ -1,0 +1,194 @@
+.bw-container {
+  --bw-primary: #3b82f6;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  max-width: 420px;
+}
+
+.bw-wrapper {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  background: #fff;
+}
+
+.bw-progress {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  gap: 4px;
+}
+
+.bw-step-dot {
+  font-size: 11px;
+  color: #9ca3af;
+  padding: 4px 8px;
+  border-radius: 12px;
+  background: #f3f4f6;
+  text-align: center;
+  flex: 1;
+}
+
+.bw-step-dot.bw-active {
+  background: var(--bw-primary);
+  color: #fff;
+}
+
+.bw-heading {
+  font-size: 18px;
+  margin: 0 0 16px 0;
+  color: #1f2937;
+}
+
+.bw-service-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.bw-service-card:hover {
+  border-color: var(--bw-primary);
+  background: #eff6ff;
+}
+
+.bw-service-name { font-weight: 600; color: #1f2937; }
+.bw-service-info { color: #6b7280; font-size: 13px; }
+
+/* Calendar */
+.bw-cal-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.bw-cal-arrow {
+  background: none;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.bw-cal-arrow:hover { background: #f3f4f6; }
+
+.bw-cal-month { font-weight: 600; font-size: 15px; color: #1f2937; }
+
+.bw-cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  text-align: center;
+}
+
+.bw-cal-header {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+  padding: 4px;
+}
+
+.bw-cal-day {
+  padding: 8px 4px;
+  border: none;
+  border-radius: 6px;
+  background: none;
+  font-size: 14px;
+  cursor: default;
+}
+
+.bw-cal-available {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--bw-primary);
+}
+
+.bw-cal-available:hover {
+  background: #eff6ff;
+}
+
+.bw-cal-disabled {
+  color: #d1d5db;
+}
+
+.bw-cal-empty { visibility: hidden; }
+
+/* Time slots */
+.bw-time-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.bw-time-slot {
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.bw-time-slot:hover {
+  border-color: var(--bw-primary);
+  background: #eff6ff;
+  color: var(--bw-primary);
+}
+
+/* Details form */
+.bw-details-form { display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+.bw-field label { display: block; font-size: 13px; font-weight: 600; color: #374151; margin-bottom: 4px; }
+.bw-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+.bw-input:focus { outline: none; border-color: var(--bw-primary); box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15); }
+
+/* Summary */
+.bw-summary {
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.bw-summary p { margin: 6px 0; font-size: 14px; color: #374151; }
+
+/* Buttons */
+.bw-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.bw-btn-primary { background: var(--bw-primary); color: #fff; }
+.bw-btn-primary:hover { filter: brightness(0.9); }
+.bw-btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.bw-btn-back { background: #f3f4f6; color: #374151; }
+.bw-btn-back:hover { background: #e5e7eb; }
+
+/* Status */
+.bw-status { font-size: 14px; text-align: center; padding: 8px; border-radius: 6px; margin-bottom: 8px; }
+.bw-status-success { background: #ecfdf5; color: #065f46; }
+.bw-status-error { background: #fef2f2; color: #991b1b; }

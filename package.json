@@ -1,0 +1,20 @@
+{
+  "name": "handonweb-booking-widget",
+  "version": "1.0.0",
+  "description": "Simple appointment booking widget with step-by-step wizard, calendar date picker, and webhook support. Zero dependencies.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "keywords": ["booking", "appointment", "widget", "scheduler", "calendar", "service-business"],
+  "author": "Hand On Web Ltd <outreach@handonweb.com> (https://www.handonweb.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hand-On-Web-Ltd/handonweb-booking-widget.git"
+  },
+  "homepage": "https://www.handonweb.com",
+  "bugs": {
+    "url": "https://github.com/Hand-On-Web-Ltd/handonweb-booking-widget/issues"
+  }
+}

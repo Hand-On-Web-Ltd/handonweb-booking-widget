@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Widget - Example</title>
+  <link rel="stylesheet" href="../booking-widget.css">
+  <style>
+    body { font-family: sans-serif; padding: 40px; background: #f9fafb; }
+    h1 { color: #1f2937; }
+    #booking { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Book an Appointment</h1>
+  <div id="booking"></div>
+
+  <script src="../index.js"></script>
+  <script>
+    const booking = new BookingWidget({
+      container: document.getElementById('booking'),
+      services: [
+        { name: 'Free Consultation', duration: 30, price: 0 },
+        { name: 'Chatbot Setup', duration: 60, price: 500 },
+        { name: 'Voice Agent Build', duration: 90, price: 1200 }
+      ],
+      availableSlots: {
+        '2026-03-10': ['09:00', '10:00', '11:00', '14:00', '15:00'],
+        '2026-03-11': ['10:00', '11:00', '13:00', '14:00'],
+        '2026-03-12': ['09:00', '10:00', '15:00', '16:00'],
+        '2026-03-13': ['11:00', '14:00', '15:00'],
+        '2026-03-17': ['09:00', '10:00', '11:00', '14:00'],
+        '2026-03-18': ['10:00', '13:00', '15:00', '16:00']
+      },
+      webhookUrl: 'https://httpbin.org/post',
+      theme: { primary: '#2563eb' }
+    });
+  </script>
+</body>
+</html>
